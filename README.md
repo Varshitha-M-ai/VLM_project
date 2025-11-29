@@ -3,7 +3,7 @@
 ## Overview
 - 3-agent pipeline: preprocessing, organ classification, report generation.
 - Agent 1: blur check, PHI anonymization, image standardization.
-- Agent 2: uterus/appendix/unknown classifier (PyTorch).
+- Agent 2: uterus/appendix/unknown classifier.
 - Agent 3: pathology-style report generator using VLM + optional RAG.
 - FastAPI backend for exposing all agents.
 
