@@ -1,0 +1,29 @@
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Image & CV
+opencv-contrib-python
+pillow
+numpy
+
+# OCR (if still needed)
+easyocr
+torch
+torchvision
+
+# NLP / RAG
+transformers
+sentence-transformers
+faiss-cpu
+
+# Utilities
+python-dotenv
+requests
+tqdm
+
+# VLM / Gemini
+google-generativeai
+
+# UI
+streamlit
